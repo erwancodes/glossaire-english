@@ -1,0 +1,153 @@
+[
+  {
+    "title": "Introduire le dossier",
+    "items": [
+      {
+        "en": "The documents I'm going to present deal with…",
+        "use": "Annoncer le thème"
+      },
+      {
+        "en": "Document A is an article from … published on …",
+        "use": "Identifier la source et la date"
+      },
+      {
+        "en": "Both documents focus on…",
+        "use": "Présenter le point commun"
+      },
+      {
+        "en": "The main issue raised here is…",
+        "use": "Formuler la problématique"
+      }
+    ]
+  },
+  {
+    "title": "Structurer",
+    "items": [
+      {
+        "en": "First of all… / Then… / Moreover… / Finally…",
+        "use": "Organiser les idées"
+      },
+      {
+        "en": "On the one hand… on the other hand…",
+        "use": "Mettre deux idées en balance"
+      },
+      {
+        "en": "Whereas document A…, document B…",
+        "use": "Comparer les documents"
+      },
+      {
+        "en": "This leads me to…",
+        "use": "Passer à l'idée suivante"
+      }
+    ]
+  },
+  {
+    "title": "Donner son avis",
+    "items": [
+      {
+        "en": "In my opinion / As far as I'm concerned…",
+        "use": "Exprimer un avis"
+      },
+      {
+        "en": "I strongly believe that…",
+        "use": "Affirmer sa position"
+      },
+      {
+        "en": "I partly agree with… but…",
+        "use": "Exprimer un accord partiel"
+      },
+      {
+        "en": "As a future IT technician, I think…",
+        "use": "Adopter un point de vue professionnel"
+      }
+    ]
+  },
+  {
+    "title": "Nuancer et argumenter",
+    "items": [
+      {
+        "en": "However / Nevertheless / Yet…",
+        "use": "Nuancer un propos"
+      },
+      {
+        "en": "It's true that…, but…",
+        "use": "Concéder un point"
+      },
+      {
+        "en": "This is a double-edged sword.",
+        "use": "Présenter deux effets opposés"
+      },
+      {
+        "en": "For instance / Let's take the example of…",
+        "use": "Illustrer un argument"
+      }
+    ]
+  },
+  {
+    "title": "Répondre à l'examinateur",
+    "items": [
+      {
+        "en": "That's a good question, let me think…",
+        "use": "Prendre le temps de réfléchir"
+      },
+      {
+        "en": "Could you repeat the question, please?",
+        "use": "Demander de répéter"
+      },
+      {
+        "en": "What I meant was… / Let me rephrase…",
+        "use": "Reformuler sa réponse"
+      },
+      {
+        "en": "If I understood correctly, you mean…",
+        "use": "Vérifier sa compréhension"
+      }
+    ]
+  },
+  {
+    "title": "Conclure",
+    "items": [
+      {
+        "en": "To sum up / To conclude…",
+        "use": "Résumer"
+      },
+      {
+        "en": "All in all…",
+        "use": "Dresser le bilan"
+      },
+      {
+        "en": "The real question is whether…",
+        "use": "Ouvrir sur une question"
+      },
+      {
+        "en": "It will be interesting to see how … evolves.",
+        "use": "Évoquer une évolution possible"
+      }
+    ]
+  },
+  {
+    "title": "Connecteurs essentiels",
+    "items": [
+      {
+        "en": "moreover, furthermore, in addition, besides",
+        "use": "Addition"
+      },
+      {
+        "en": "however, whereas, although, despite, on the contrary",
+        "use": "Opposition"
+      },
+      {
+        "en": "because of, due to, since, as",
+        "use": "Cause"
+      },
+      {
+        "en": "therefore, as a result, consequently, thus",
+        "use": "Conséquence"
+      },
+      {
+        "en": "for instance, such as, like, namely",
+        "use": "Exemple"
+      }
+    ]
+  }
+]

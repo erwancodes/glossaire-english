@@ -1,0 +1,1596 @@
+[
+  {
+    "num": "15",
+    "title": "Dangers of AI",
+    "ai": true,
+    "intro": "Risques de l'intelligence artificielle : désinformation, biais, emploi, perte de contrôle, régulation.",
+    "terms": [
+      {
+        "en": "Artificial Intelligence (AI)",
+        "fr": "Intelligence artificielle (IA)",
+        "def": "Machines able to perform tasks that normally require human intelligence."
+      },
+      {
+        "en": "Generative AI",
+        "fr": "IA générative",
+        "def": "AI that creates text, images, audio or video (ChatGPT, Midjourney, Sora)."
+      },
+      {
+        "en": "Large Language Model (LLM)",
+        "fr": "Grand modèle de langage",
+        "def": "AI trained on huge amounts of text to predict and generate language."
+      },
+      {
+        "en": "Machine learning / Deep learning",
+        "fr": "Apprentissage automatique / profond",
+        "def": "Systems that learn patterns from data instead of being explicitly programmed."
+      },
+      {
+        "en": "Algorithm",
+        "fr": "Algorithme",
+        "def": "A set of rules a computer follows to solve a problem."
+      },
+      {
+        "en": "Training data / dataset",
+        "fr": "Données d'entraînement",
+        "def": "The data used to teach an AI model."
+      },
+      {
+        "en": "Bias / biased",
+        "fr": "Biais / biaisé",
+        "def": "When an AI treats groups unfairly because its data was unbalanced."
+      },
+      {
+        "en": "Hallucination",
+        "fr": "Hallucination",
+        "def": "When an AI confidently invents false information."
+      },
+      {
+        "en": "Misinformation / Disinformation",
+        "fr": "Fausse info / désinformation (volontaire)",
+        "def": "Disinformation is deliberately spread to deceive."
+      },
+      {
+        "en": "Fake news",
+        "fr": "Infox",
+        "def": "False stories presented as real news."
+      },
+      {
+        "en": "Job displacement / automation",
+        "fr": "Suppression d'emplois / automatisation",
+        "def": "Workers replaced by machines or software."
+      },
+      {
+        "en": "To replace / to take over jobs",
+        "fr": "Remplacer / prendre les emplois",
+        "def": "AI could take over repetitive white-collar jobs."
+      },
+      {
+        "en": "Black box",
+        "fr": "Boîte noire",
+        "def": "A system whose decisions cannot be explained."
+      },
+      {
+        "en": "Transparency / explainability",
+        "fr": "Transparence / explicabilité",
+        "def": "Being able to understand why the AI made a decision."
+      },
+      {
+        "en": "Accountability / liability",
+        "fr": "Responsabilité",
+        "def": "Who is responsible when an AI makes a mistake?"
+      },
+      {
+        "en": "Ethics / ethical",
+        "fr": "Éthique",
+        "def": "Moral principles guiding how AI should be used."
+      },
+      {
+        "en": "Regulation / to regulate",
+        "fr": "Réglementation / réglementer",
+        "def": "Laws that control AI, e.g. the EU AI Act (2024)."
+      },
+      {
+        "en": "AI Act",
+        "fr": "Règlement européen sur l'IA",
+        "def": "EU law classifying AI systems by level of risk."
+      },
+      {
+        "en": "Surveillance",
+        "fr": "Surveillance",
+        "def": "Monitoring people, often without consent."
+      },
+      {
+        "en": "Autonomous weapons",
+        "fr": "Armes autonomes",
+        "def": "Weapons that choose and attack targets without humans."
+      },
+      {
+        "en": "AGI (Artificial General Intelligence)",
+        "fr": "IA générale",
+        "def": "Hypothetical AI as intelligent as a human in every field."
+      },
+      {
+        "en": "Superintelligence / loss of control",
+        "fr": "Superintelligence / perte de contrôle",
+        "def": "Fear that AI could become impossible to control."
+      },
+      {
+        "en": "Over-reliance / dependence",
+        "fr": "Dépendance excessive",
+        "def": "Relying too much on AI and losing critical thinking."
+      },
+      {
+        "en": "Plagiarism / cheating",
+        "fr": "Plagiat / triche",
+        "def": "Students using ChatGPT to write essays."
+      },
+      {
+        "en": "Copyright infringement",
+        "fr": "Violation du droit d'auteur",
+        "def": "AI trained on artists' work without permission."
+      },
+      {
+        "en": "Human oversight",
+        "fr": "Contrôle humain",
+        "def": "Keeping a human in the loop for important decisions."
+      },
+      {
+        "en": "A double-edged sword",
+        "fr": "Une arme à double tranchant",
+        "def": "Something with both benefits and dangers."
+      },
+      {
+        "en": "Safeguards",
+        "fr": "Garde-fous",
+        "def": "Protections that limit misuse."
+      }
+    ],
+    "phrases": [
+      "AI is a double-edged sword: it boosts productivity but raises ethical concerns.",
+      "The main danger is not the technology itself but how it is used.",
+      "We need strong regulation, such as the EU AI Act, and human oversight."
+    ],
+    "questions": [
+      "Will AI destroy more jobs than it creates?",
+      "Who is responsible when an AI makes a mistake?",
+      "Should AI be banned in schools?"
+    ]
+  },
+  {
+    "num": "02",
+    "title": "Voice-cloning and deepfakes",
+    "ai": true,
+    "intro": "Contenus truqués générés par IA : vidéos, voix, arnaques, manipulation politique.",
+    "terms": [
+      {
+        "en": "Deepfake",
+        "fr": "Hypertrucage",
+        "def": "Fake video/image/audio created with AI that looks real."
+      },
+      {
+        "en": "Voice cloning",
+        "fr": "Clonage vocal",
+        "def": "AI reproducing someone's voice from a few seconds of audio."
+      },
+      {
+        "en": "Synthetic media",
+        "fr": "Médias synthétiques",
+        "def": "Any content generated by AI."
+      },
+      {
+        "en": "Face swap",
+        "fr": "Échange de visage",
+        "def": "Replacing a face with another in a video."
+      },
+      {
+        "en": "Impersonation / to impersonate",
+        "fr": "Usurpation / se faire passer pour",
+        "def": "Pretending to be someone else."
+      },
+      {
+        "en": "Identity theft",
+        "fr": "Usurpation d'identité",
+        "def": "Stealing personal details to act as someone."
+      },
+      {
+        "en": "Scam / scammer",
+        "fr": "Arnaque / arnaqueur",
+        "def": "A dishonest scheme to steal money."
+      },
+      {
+        "en": "Fraud / fraudster",
+        "fr": "Fraude / fraudeur",
+        "def": ""
+      },
+      {
+        "en": "CEO fraud / fake president scam",
+        "fr": "Arnaque au faux président",
+        "def": "Criminals imitate a boss's voice to order a bank transfer."
+      },
+      {
+        "en": "Vishing (voice phishing)",
+        "fr": "Hameçonnage vocal",
+        "def": "Phishing done by phone call."
+      },
+      {
+        "en": "Grandparent scam",
+        "fr": "Arnaque aux proches",
+        "def": "A fake call from a 'grandchild' in trouble asking for money."
+      },
+      {
+        "en": "Manipulation / to manipulate",
+        "fr": "Manipulation",
+        "def": "Influencing people dishonestly."
+      },
+      {
+        "en": "Election interference",
+        "fr": "Ingérence électorale",
+        "def": "Fake videos of politicians to influence voters."
+      },
+      {
+        "en": "Revenge porn / non-consensual images",
+        "fr": "Images intimes non consenties",
+        "def": "Deepfakes used to harass, mostly women."
+      },
+      {
+        "en": "Cyberbullying / harassment",
+        "fr": "Cyberharcèlement",
+        "def": ""
+      },
+      {
+        "en": "Reputation damage",
+        "fr": "Atteinte à la réputation",
+        "def": ""
+      },
+      {
+        "en": "Consent",
+        "fr": "Consentement",
+        "def": "Permission to use someone's face or voice."
+      },
+      {
+        "en": "Authenticity / to authenticate",
+        "fr": "Authenticité / authentifier",
+        "def": "Proving a content is real."
+      },
+      {
+        "en": "Detection tools",
+        "fr": "Outils de détection",
+        "def": "Software that spots deepfakes."
+      },
+      {
+        "en": "Watermark / labelling",
+        "fr": "Filigrane / étiquetage",
+        "def": "Marking content as AI-generated."
+      },
+      {
+        "en": "Safe word / code word",
+        "fr": "Mot de passe familial",
+        "def": "A secret word to check a caller is really your relative."
+      },
+      {
+        "en": "Trust / distrust",
+        "fr": "Confiance / méfiance",
+        "def": "'Seeing is no longer believing.'"
+      },
+      {
+        "en": "Liar's dividend",
+        "fr": "Dividende du menteur",
+        "def": "Real evidence can be dismissed as 'just a deepfake'."
+      },
+      {
+        "en": "Gullible",
+        "fr": "Crédule",
+        "def": "Easily tricked."
+      }
+    ],
+    "phrases": [
+      "Seeing is no longer believing.",
+      "Deepfakes undermine trust in media and democracy.",
+      "Families should agree on a safe word to detect voice-cloning scams."
+    ],
+    "questions": [
+      "Should creating deepfakes be a crime?",
+      "How can we teach people to spot fake content?",
+      "Can deepfakes be used for good (cinema, dubbing, education)?"
+    ]
+  },
+  {
+    "num": "10",
+    "title": "AI and smart devices",
+    "ai": true,
+    "intro": "Objets connectés, assistants vocaux, maison intelligente, vie privée.",
+    "terms": [
+      {
+        "en": "Smart device",
+        "fr": "Appareil intelligent / connecté",
+        "def": "A device connected to the internet that can act automatically."
+      },
+      {
+        "en": "Internet of Things (IoT)",
+        "fr": "Internet des objets",
+        "def": "Network of connected everyday objects."
+      },
+      {
+        "en": "Voice assistant",
+        "fr": "Assistant vocal",
+        "def": "Alexa, Siri, Google Assistant."
+      },
+      {
+        "en": "Smart speaker",
+        "fr": "Enceinte connectée",
+        "def": ""
+      },
+      {
+        "en": "Smart home / home automation",
+        "fr": "Maison connectée / domotique",
+        "def": "Lights, heating, locks controlled by apps."
+      },
+      {
+        "en": "Wearable",
+        "fr": "Objet connecté portable",
+        "def": "Smartwatch, fitness tracker, smart glasses."
+      },
+      {
+        "en": "Smartwatch / fitness tracker",
+        "fr": "Montre connectée / bracelet",
+        "def": ""
+      },
+      {
+        "en": "Sensor",
+        "fr": "Capteur",
+        "def": ""
+      },
+      {
+        "en": "Always listening / always on",
+        "fr": "Toujours à l'écoute",
+        "def": "Microphones waiting for a wake word."
+      },
+      {
+        "en": "Wake word",
+        "fr": "Mot de réveil",
+        "def": "'Hey Siri', 'OK Google'."
+      },
+      {
+        "en": "To collect / harvest data",
+        "fr": "Collecter des données",
+        "def": ""
+      },
+      {
+        "en": "Personal data",
+        "fr": "Données personnelles",
+        "def": ""
+      },
+      {
+        "en": "Privacy / invasion of privacy",
+        "fr": "Vie privée / atteinte à la vie privée",
+        "def": ""
+      },
+      {
+        "en": "Tracking / to track",
+        "fr": "Pistage / suivre",
+        "def": ""
+      },
+      {
+        "en": "Targeted advertising",
+        "fr": "Publicité ciblée",
+        "def": "Ads based on your data."
+      },
+      {
+        "en": "Convenience",
+        "fr": "Commodité / praticité",
+        "def": "The main benefit: making life easier."
+      },
+      {
+        "en": "Hands-free",
+        "fr": "Mains libres",
+        "def": ""
+      },
+      {
+        "en": "Vulnerability / to hack",
+        "fr": "Faille / pirater",
+        "def": "Cheap IoT devices are often easy to hack."
+      },
+      {
+        "en": "Botnet",
+        "fr": "Réseau de machines zombies",
+        "def": "Hacked devices used together for attacks (Mirai)."
+      },
+      {
+        "en": "Firmware update",
+        "fr": "Mise à jour du micrologiciel",
+        "def": ""
+      },
+      {
+        "en": "Default password",
+        "fr": "Mot de passe par défaut",
+        "def": "A major security weakness of IoT."
+      },
+      {
+        "en": "Self-driving car",
+        "fr": "Voiture autonome",
+        "def": ""
+      },
+      {
+        "en": "Personalisation / recommendation",
+        "fr": "Personnalisation / recommandation",
+        "def": ""
+      },
+      {
+        "en": "Elderly care / assistance",
+        "fr": "Aide aux personnes âgées",
+        "def": "Fall detectors, reminders for medication."
+      }
+    ],
+    "phrases": [
+      "Smart devices make life more convenient, but at the cost of our privacy.",
+      "If the product is free, you are the product.",
+      "Every connected device is a potential entry point for hackers."
+    ],
+    "questions": [
+      "Is convenience worth giving up privacy?",
+      "Would you accept a voice assistant in your bedroom?",
+      "Who owns the data collected by your smartwatch?"
+    ]
+  },
+  {
+    "num": "11",
+    "title": "AI and the environment",
+    "ai": true,
+    "intro": "Impact écologique de l'IA (énergie, eau, data centers) mais aussi l'IA au service du climat.",
+    "terms": [
+      {
+        "en": "Carbon footprint",
+        "fr": "Empreinte carbone",
+        "def": "Total greenhouse gases produced."
+      },
+      {
+        "en": "Greenhouse gas emissions",
+        "fr": "Émissions de gaz à effet de serre",
+        "def": ""
+      },
+      {
+        "en": "Energy consumption",
+        "fr": "Consommation d'énergie",
+        "def": "Training a large AI model uses huge amounts of electricity."
+      },
+      {
+        "en": "Power-hungry / energy-intensive",
+        "fr": "Énergivore",
+        "def": ""
+      },
+      {
+        "en": "Data centre",
+        "fr": "Centre de données",
+        "def": "Buildings full of servers running AI and the cloud."
+      },
+      {
+        "en": "Server",
+        "fr": "Serveur",
+        "def": ""
+      },
+      {
+        "en": "Cooling system",
+        "fr": "Système de refroidissement",
+        "def": "Data centres use lots of water to cool servers."
+      },
+      {
+        "en": "Water usage",
+        "fr": "Consommation d'eau",
+        "def": "A conversation with a chatbot can 'drink' a small bottle of water."
+      },
+      {
+        "en": "GPU / chip",
+        "fr": "Processeur graphique / puce",
+        "def": "Hardware used to train AI."
+      },
+      {
+        "en": "Rare earth metals",
+        "fr": "Terres rares",
+        "def": "Mined materials used in electronics."
+      },
+      {
+        "en": "E-waste",
+        "fr": "Déchets électroniques",
+        "def": ""
+      },
+      {
+        "en": "Planned obsolescence",
+        "fr": "Obsolescence programmée",
+        "def": ""
+      },
+      {
+        "en": "Renewable energy",
+        "fr": "Énergie renouvelable",
+        "def": "Solar, wind, hydro."
+      },
+      {
+        "en": "Fossil fuels",
+        "fr": "Combustibles fossiles",
+        "def": ""
+      },
+      {
+        "en": "Sustainable / sustainability",
+        "fr": "Durable / durabilité",
+        "def": ""
+      },
+      {
+        "en": "Green IT / digital sobriety",
+        "fr": "Numérique responsable / sobriété numérique",
+        "def": ""
+      },
+      {
+        "en": "Climate change / global warming",
+        "fr": "Changement climatique / réchauffement",
+        "def": ""
+      },
+      {
+        "en": "To reduce / cut emissions",
+        "fr": "Réduire les émissions",
+        "def": ""
+      },
+      {
+        "en": "Net zero / carbon neutral",
+        "fr": "Zéro émission nette / neutre en carbone",
+        "def": ""
+      },
+      {
+        "en": "Greenwashing",
+        "fr": "Écoblanchiment",
+        "def": "Pretending to be eco-friendly."
+      },
+      {
+        "en": "Smart grid",
+        "fr": "Réseau électrique intelligent",
+        "def": "AI optimises electricity distribution."
+      },
+      {
+        "en": "Climate modelling / weather forecasting",
+        "fr": "Modélisation du climat / prévisions météo",
+        "def": ""
+      },
+      {
+        "en": "Precision agriculture",
+        "fr": "Agriculture de précision",
+        "def": "AI reduces water and pesticide use."
+      },
+      {
+        "en": "Trade-off",
+        "fr": "Compromis",
+        "def": "Benefits vs environmental cost."
+      }
+    ],
+    "phrases": [
+      "AI could be both part of the problem and part of the solution.",
+      "The environmental cost of AI is largely invisible to users.",
+      "Tech companies should power their data centres with renewable energy."
+    ],
+    "questions": [
+      "Is AI worth its environmental cost?",
+      "Should we limit unnecessary uses of AI (memes, images)?",
+      "Can AI help fight climate change?"
+    ]
+  },
+  {
+    "num": "13",
+    "title": "Facial recognition",
+    "ai": true,
+    "intro": "Reconnaissance faciale : sécurité, police, JO, vie privée, biais.",
+    "terms": [
+      {
+        "en": "Facial recognition",
+        "fr": "Reconnaissance faciale",
+        "def": "Technology identifying a person from their face."
+      },
+      {
+        "en": "Biometric data / biometrics",
+        "fr": "Données biométriques",
+        "def": "Face, fingerprints, iris, voice."
+      },
+      {
+        "en": "Fingerprint",
+        "fr": "Empreinte digitale",
+        "def": ""
+      },
+      {
+        "en": "Face ID / to unlock",
+        "fr": "Face ID / déverrouiller",
+        "def": ""
+      },
+      {
+        "en": "CCTV camera",
+        "fr": "Caméra de vidéosurveillance",
+        "def": ""
+      },
+      {
+        "en": "Mass surveillance",
+        "fr": "Surveillance de masse",
+        "def": ""
+      },
+      {
+        "en": "Algorithmic video surveillance",
+        "fr": "Vidéosurveillance algorithmique (VSA)",
+        "def": "Tested in France during the Paris 2024 Olympics."
+      },
+      {
+        "en": "Big Brother",
+        "fr": "Big Brother",
+        "def": "Reference to Orwell's 1984: total state surveillance."
+      },
+      {
+        "en": "Law enforcement",
+        "fr": "Forces de l'ordre",
+        "def": ""
+      },
+      {
+        "en": "Suspect / to identify",
+        "fr": "Suspect / identifier",
+        "def": ""
+      },
+      {
+        "en": "False positive",
+        "fr": "Faux positif",
+        "def": "An innocent person wrongly identified."
+      },
+      {
+        "en": "Wrongful arrest",
+        "fr": "Arrestation injustifiée",
+        "def": ""
+      },
+      {
+        "en": "Racial / gender bias",
+        "fr": "Biais racial / de genre",
+        "def": "Less accurate on women and people of colour."
+      },
+      {
+        "en": "Accuracy / error rate",
+        "fr": "Précision / taux d'erreur",
+        "def": ""
+      },
+      {
+        "en": "Civil liberties",
+        "fr": "Libertés publiques",
+        "def": ""
+      },
+      {
+        "en": "Anonymity",
+        "fr": "Anonymat",
+        "def": ""
+      },
+      {
+        "en": "Consent",
+        "fr": "Consentement",
+        "def": ""
+      },
+      {
+        "en": "GDPR",
+        "fr": "RGPD",
+        "def": "EU law protecting personal data."
+      },
+      {
+        "en": "CNIL",
+        "fr": "CNIL",
+        "def": "French data protection authority."
+      },
+      {
+        "en": "Social credit system",
+        "fr": "Système de crédit social",
+        "def": "China rates citizens' behaviour."
+      },
+      {
+        "en": "Airport boarding / border control",
+        "fr": "Embarquement / contrôle aux frontières",
+        "def": ""
+      },
+      {
+        "en": "Ban / moratorium",
+        "fr": "Interdiction / moratoire",
+        "def": ""
+      },
+      {
+        "en": "Public safety vs privacy",
+        "fr": "Sécurité publique vs vie privée",
+        "def": "The central debate."
+      }
+    ],
+    "phrases": [
+      "Facial recognition can make us safer, but it threatens our anonymity in public spaces.",
+      "We must find a balance between security and freedom.",
+      "Those who have nothing to hide have nothing to fear — but is that really true?"
+    ],
+    "questions": [
+      "Should facial recognition be allowed in public spaces?",
+      "Would you trade privacy for security?",
+      "Is the 'nothing to hide' argument valid?"
+    ]
+  },
+  {
+    "num": "09",
+    "title": "Metaverse",
+    "ai": true,
+    "intro": "Mondes virtuels immersifs, VR/AR, économie virtuelle, risques sociaux.",
+    "terms": [
+      {
+        "en": "Metaverse",
+        "fr": "Métavers",
+        "def": "A shared, immersive virtual world."
+      },
+      {
+        "en": "Virtual reality (VR)",
+        "fr": "Réalité virtuelle",
+        "def": ""
+      },
+      {
+        "en": "Augmented reality (AR)",
+        "fr": "Réalité augmentée",
+        "def": "Digital elements added to the real world (Pokémon Go)."
+      },
+      {
+        "en": "Mixed reality / XR",
+        "fr": "Réalité mixte / étendue",
+        "def": ""
+      },
+      {
+        "en": "Headset",
+        "fr": "Casque",
+        "def": "Meta Quest, Apple Vision Pro."
+      },
+      {
+        "en": "Avatar",
+        "fr": "Avatar",
+        "def": "Your digital representation."
+      },
+      {
+        "en": "Immersive / immersion",
+        "fr": "Immersif / immersion",
+        "def": ""
+      },
+      {
+        "en": "Virtual world / environment",
+        "fr": "Monde virtuel",
+        "def": ""
+      },
+      {
+        "en": "Digital twin",
+        "fr": "Jumeau numérique",
+        "def": "Virtual copy of a real object or factory."
+      },
+      {
+        "en": "NFT (non-fungible token)",
+        "fr": "Jeton non fongible",
+        "def": "Unique digital asset on a blockchain."
+      },
+      {
+        "en": "Blockchain",
+        "fr": "Chaîne de blocs",
+        "def": ""
+      },
+      {
+        "en": "Cryptocurrency",
+        "fr": "Cryptomonnaie",
+        "def": ""
+      },
+      {
+        "en": "Virtual real estate",
+        "fr": "Immobilier virtuel",
+        "def": ""
+      },
+      {
+        "en": "Remote work / virtual meeting",
+        "fr": "Télétravail / réunion virtuelle",
+        "def": ""
+      },
+      {
+        "en": "Gaming",
+        "fr": "Jeu vidéo",
+        "def": "Roblox, Fortnite."
+      },
+      {
+        "en": "Escapism",
+        "fr": "Évasion de la réalité",
+        "def": ""
+      },
+      {
+        "en": "Isolation / loneliness",
+        "fr": "Isolement / solitude",
+        "def": ""
+      },
+      {
+        "en": "Motion sickness",
+        "fr": "Cinétose / mal des transports",
+        "def": ""
+      },
+      {
+        "en": "Virtual harassment",
+        "fr": "Harcèlement virtuel",
+        "def": ""
+      },
+      {
+        "en": "Hype / buzzword",
+        "fr": "Effet de mode / mot à la mode",
+        "def": "Meta invested billions with mixed results."
+      },
+      {
+        "en": "Interoperability",
+        "fr": "Interopérabilité",
+        "def": ""
+      },
+      {
+        "en": "Training / simulation",
+        "fr": "Formation / simulation",
+        "def": "Surgeons, pilots, soldiers."
+      }
+    ],
+    "phrases": [
+      "The metaverse blurs the line between the real and the virtual world.",
+      "It offers new opportunities for education and work, but risks isolating people.",
+      "So far, the metaverse has been more hype than reality."
+    ],
+    "questions": [
+      "Would you work or study in the metaverse?",
+      "Is the metaverse the future or a failed trend?",
+      "Can virtual relationships replace real ones?"
+    ]
+  },
+  {
+    "num": "01",
+    "title": "Social media addiction",
+    "ai": false,
+    "intro": "Dépendance aux réseaux sociaux, santé mentale, algorithmes, jeunes.",
+    "terms": [
+      {
+        "en": "Social media / social networks",
+        "fr": "Réseaux sociaux",
+        "def": ""
+      },
+      {
+        "en": "Addiction / addicted to",
+        "fr": "Addiction / accro à",
+        "def": ""
+      },
+      {
+        "en": "Screen time",
+        "fr": "Temps d'écran",
+        "def": ""
+      },
+      {
+        "en": "Doomscrolling / endless scrolling",
+        "fr": "Défilement compulsif",
+        "def": ""
+      },
+      {
+        "en": "Infinite scroll / autoplay",
+        "fr": "Défilement infini / lecture auto",
+        "def": "Design features to keep you hooked."
+      },
+      {
+        "en": "Notifications",
+        "fr": "Notifications",
+        "def": ""
+      },
+      {
+        "en": "Dopamine",
+        "fr": "Dopamine",
+        "def": "Brain chemical released by likes."
+      },
+      {
+        "en": "Recommendation algorithm",
+        "fr": "Algorithme de recommandation",
+        "def": "TikTok's 'For You' page."
+      },
+      {
+        "en": "Attention economy",
+        "fr": "Économie de l'attention",
+        "def": ""
+      },
+      {
+        "en": "FOMO (fear of missing out)",
+        "fr": "Peur de rater quelque chose",
+        "def": ""
+      },
+      {
+        "en": "Self-esteem / body image",
+        "fr": "Estime de soi / image corporelle",
+        "def": ""
+      },
+      {
+        "en": "Anxiety / depression",
+        "fr": "Anxiété / dépression",
+        "def": ""
+      },
+      {
+        "en": "Mental health",
+        "fr": "Santé mentale",
+        "def": ""
+      },
+      {
+        "en": "Sleep deprivation",
+        "fr": "Manque de sommeil",
+        "def": ""
+      },
+      {
+        "en": "Influencer",
+        "fr": "Influenceur",
+        "def": ""
+      },
+      {
+        "en": "Peer pressure",
+        "fr": "Pression des pairs",
+        "def": ""
+      },
+      {
+        "en": "Cyberbullying",
+        "fr": "Cyberharcèlement",
+        "def": ""
+      },
+      {
+        "en": "Echo chamber / filter bubble",
+        "fr": "Chambre d'écho / bulle de filtres",
+        "def": ""
+      },
+      {
+        "en": "Digital detox",
+        "fr": "Détox numérique",
+        "def": ""
+      },
+      {
+        "en": "Age verification / minimum age",
+        "fr": "Vérification de l'âge / âge minimum",
+        "def": "Australia banned social media for under-16s (2025)."
+      },
+      {
+        "en": "Parental control",
+        "fr": "Contrôle parental",
+        "def": ""
+      },
+      {
+        "en": "Hooked / glued to the screen",
+        "fr": "Accro / scotché à l'écran",
+        "def": ""
+      }
+    ],
+    "phrases": [
+      "Social media platforms are designed to be addictive.",
+      "Young people are the most vulnerable to its effects on mental health.",
+      "The solution lies in education, regulation and self-discipline."
+    ],
+    "questions": [
+      "Should social media be banned for under-15s?",
+      "Are platforms responsible for users' addiction?",
+      "Have you ever tried a digital detox?"
+    ]
+  },
+  {
+    "num": "03",
+    "title": "Ransomware",
+    "ai": false,
+    "intro": "Rançongiciels : chiffrement des données, demande de rançon, hôpitaux, entreprises.",
+    "terms": [
+      {
+        "en": "Ransomware",
+        "fr": "Rançongiciel",
+        "def": "Malware that encrypts files and demands a ransom."
+      },
+      {
+        "en": "Ransom / to pay a ransom",
+        "fr": "Rançon / payer une rançon",
+        "def": ""
+      },
+      {
+        "en": "Malware",
+        "fr": "Logiciel malveillant",
+        "def": ""
+      },
+      {
+        "en": "To encrypt / encryption",
+        "fr": "Chiffrer / chiffrement",
+        "def": ""
+      },
+      {
+        "en": "Decryption key",
+        "fr": "Clé de déchiffrement",
+        "def": ""
+      },
+      {
+        "en": "Double extortion",
+        "fr": "Double extorsion",
+        "def": "Encrypting AND threatening to leak data."
+      },
+      {
+        "en": "Phishing email",
+        "fr": "E-mail d'hameçonnage",
+        "def": "The most common entry point."
+      },
+      {
+        "en": "Malicious attachment / link",
+        "fr": "Pièce jointe / lien malveillant",
+        "def": ""
+      },
+      {
+        "en": "Backup / to back up",
+        "fr": "Sauvegarde / sauvegarder",
+        "def": "Offline backups: the best defence."
+      },
+      {
+        "en": "To restore",
+        "fr": "Restaurer",
+        "def": ""
+      },
+      {
+        "en": "Downtime / disruption",
+        "fr": "Interruption de service",
+        "def": ""
+      },
+      {
+        "en": "Hospital attack",
+        "fr": "Attaque contre un hôpital",
+        "def": "French hospitals were hit (Corbeil-Essonnes 2022)."
+      },
+      {
+        "en": "Critical infrastructure",
+        "fr": "Infrastructures critiques",
+        "def": ""
+      },
+      {
+        "en": "Ransomware-as-a-Service (RaaS)",
+        "fr": "Rançongiciel en tant que service",
+        "def": ""
+      },
+      {
+        "en": "Cybercriminal gang",
+        "fr": "Gang de cybercriminels",
+        "def": "LockBit, Conti."
+      },
+      {
+        "en": "Bitcoin / untraceable payment",
+        "fr": "Bitcoin / paiement intraçable",
+        "def": ""
+      },
+      {
+        "en": "Incident response",
+        "fr": "Réponse à incident",
+        "def": ""
+      },
+      {
+        "en": "Patch / security update",
+        "fr": "Correctif / mise à jour",
+        "def": ""
+      },
+      {
+        "en": "ANSSI",
+        "fr": "ANSSI",
+        "def": "French national cybersecurity agency."
+      }
+    ],
+    "phrases": [
+      "Paying the ransom does not guarantee you will get your data back.",
+      "Regular offline backups are the best protection against ransomware.",
+      "Most attacks start with a simple human error."
+    ],
+    "questions": [
+      "Should companies be allowed to pay ransoms?",
+      "Who should pay for the damage?",
+      "How can small businesses protect themselves?"
+    ]
+  },
+  {
+    "num": "04 / 07 / 12",
+    "title": "Cybersecurity, data safety & cyber attacks",
+    "ai": false,
+    "intro": "Thèmes 04, 07 et 12 regroupés : protection des systèmes, types d'attaques, bonnes pratiques.",
+    "terms": [
+      {
+        "en": "Cybersecurity",
+        "fr": "Cybersécurité",
+        "def": ""
+      },
+      {
+        "en": "Cyber attack / cyberattack",
+        "fr": "Cyberattaque",
+        "def": ""
+      },
+      {
+        "en": "Hacker / to hack",
+        "fr": "Pirate / pirater",
+        "def": ""
+      },
+      {
+        "en": "Threat / threat actor",
+        "fr": "Menace / acteur malveillant",
+        "def": ""
+      },
+      {
+        "en": "Vulnerability / flaw / breach",
+        "fr": "Vulnérabilité / faille / brèche",
+        "def": ""
+      },
+      {
+        "en": "Phishing / spear phishing",
+        "fr": "Hameçonnage / ciblé",
+        "def": ""
+      },
+      {
+        "en": "Social engineering",
+        "fr": "Ingénierie sociale",
+        "def": "Manipulating people to get information."
+      },
+      {
+        "en": "DDoS attack",
+        "fr": "Attaque par déni de service",
+        "def": "Overloading a server to crash it."
+      },
+      {
+        "en": "Virus / worm / trojan / spyware",
+        "fr": "Virus / ver / cheval de Troie / logiciel espion",
+        "def": ""
+      },
+      {
+        "en": "Zero-day",
+        "fr": "Faille zero-day",
+        "def": "Unknown flaw with no patch."
+      },
+      {
+        "en": "Brute force attack",
+        "fr": "Attaque par force brute",
+        "def": ""
+      },
+      {
+        "en": "Password / passphrase",
+        "fr": "Mot de passe / phrase de passe",
+        "def": ""
+      },
+      {
+        "en": "Password manager",
+        "fr": "Gestionnaire de mots de passe",
+        "def": ""
+      },
+      {
+        "en": "Two-factor authentication (2FA/MFA)",
+        "fr": "Double authentification",
+        "def": ""
+      },
+      {
+        "en": "Firewall",
+        "fr": "Pare-feu",
+        "def": ""
+      },
+      {
+        "en": "Antivirus",
+        "fr": "Antivirus",
+        "def": ""
+      },
+      {
+        "en": "VPN",
+        "fr": "Réseau privé virtuel",
+        "def": ""
+      },
+      {
+        "en": "Encryption",
+        "fr": "Chiffrement",
+        "def": ""
+      },
+      {
+        "en": "Penetration test (pentest)",
+        "fr": "Test d'intrusion",
+        "def": ""
+      },
+      {
+        "en": "Ethical hacker / white hat",
+        "fr": "Hacker éthique",
+        "def": ""
+      },
+      {
+        "en": "SOC (Security Operations Center)",
+        "fr": "Centre opérationnel de sécurité",
+        "def": ""
+      },
+      {
+        "en": "Cyber hygiene / best practices",
+        "fr": "Hygiène numérique / bonnes pratiques",
+        "def": ""
+      },
+      {
+        "en": "Awareness training",
+        "fr": "Sensibilisation",
+        "def": ""
+      },
+      {
+        "en": "Weakest link",
+        "fr": "Maillon faible",
+        "def": "Humans are often the weakest link."
+      },
+      {
+        "en": "State-sponsored attack / cyberwarfare",
+        "fr": "Attaque étatique / cyberguerre",
+        "def": ""
+      },
+      {
+        "en": "Data safety / data protection",
+        "fr": "Sécurité / protection des données",
+        "def": ""
+      },
+      {
+        "en": "To update / to patch",
+        "fr": "Mettre à jour / corriger",
+        "def": ""
+      }
+    ],
+    "phrases": [
+      "Cybersecurity is everyone's business, not only IT specialists'.",
+      "Humans are often the weakest link in the security chain.",
+      "As a future IT technician (BTS SIO), I will have to protect organisations from these threats."
+    ],
+    "questions": [
+      "Are we doing enough to protect ourselves online?",
+      "Should cybersecurity be taught at school?",
+      "Is cyberwar the war of the future?"
+    ]
+  },
+  {
+    "num": "08",
+    "title": "QR code scamming (quishing)",
+    "ai": false,
+    "intro": "Arnaques par QR codes : faux QR sur parcmètres, e-mails, colis.",
+    "terms": [
+      {
+        "en": "QR code (Quick Response)",
+        "fr": "Code QR",
+        "def": ""
+      },
+      {
+        "en": "Quishing (QR phishing)",
+        "fr": "Hameçonnage par QR code",
+        "def": ""
+      },
+      {
+        "en": "To scan",
+        "fr": "Scanner",
+        "def": ""
+      },
+      {
+        "en": "Fake / fraudulent QR code",
+        "fr": "Faux QR code",
+        "def": ""
+      },
+      {
+        "en": "Sticker placed over the real one",
+        "fr": "Autocollant collé par-dessus",
+        "def": "Common on parking meters and EV chargers."
+      },
+      {
+        "en": "Parking meter",
+        "fr": "Horodateur",
+        "def": ""
+      },
+      {
+        "en": "Malicious website / fake website",
+        "fr": "Site malveillant / frauduleux",
+        "def": ""
+      },
+      {
+        "en": "To redirect",
+        "fr": "Rediriger",
+        "def": ""
+      },
+      {
+        "en": "To steal credentials / bank details",
+        "fr": "Voler identifiants / coordonnées bancaires",
+        "def": ""
+      },
+      {
+        "en": "URL preview",
+        "fr": "Aperçu de l'URL",
+        "def": "Check the link before opening it."
+      },
+      {
+        "en": "Contactless payment",
+        "fr": "Paiement sans contact",
+        "def": ""
+      },
+      {
+        "en": "Bypass email filters",
+        "fr": "Contourner les filtres e-mail",
+        "def": "Images escape anti-phishing filters."
+      },
+      {
+        "en": "To be wary / cautious",
+        "fr": "Être méfiant / prudent",
+        "def": ""
+      },
+      {
+        "en": "Red flag",
+        "fr": "Signal d'alerte",
+        "def": ""
+      }
+    ],
+    "phrases": [
+      "QR codes are convenient, but you cannot see where they lead before scanning.",
+      "Always check the URL before entering any personal information."
+    ],
+    "questions": [
+      "Should QR codes be replaced by safer technologies?",
+      "Have you ever scanned a QR code without thinking?"
+    ]
+  },
+  {
+    "num": "14",
+    "title": "Data leaks",
+    "ai": false,
+    "intro": "Fuites de données : piratages massifs, revente sur le dark web, RGPD.",
+    "terms": [
+      {
+        "en": "Data leak / data breach",
+        "fr": "Fuite / violation de données",
+        "def": ""
+      },
+      {
+        "en": "Personal / sensitive data",
+        "fr": "Données personnelles / sensibles",
+        "def": ""
+      },
+      {
+        "en": "To leak / to expose",
+        "fr": "Fuiter / exposer",
+        "def": ""
+      },
+      {
+        "en": "Dark web",
+        "fr": "Dark web",
+        "def": "Hidden part of the internet where data is sold."
+      },
+      {
+        "en": "To sell data",
+        "fr": "Revendre des données",
+        "def": ""
+      },
+      {
+        "en": "Credentials",
+        "fr": "Identifiants",
+        "def": ""
+      },
+      {
+        "en": "Social security number",
+        "fr": "Numéro de sécurité sociale",
+        "def": "France Travail leak 2024: 43 million people."
+      },
+      {
+        "en": "Credential stuffing",
+        "fr": "Bourrage d'identifiants",
+        "def": "Reusing leaked passwords on other sites."
+      },
+      {
+        "en": "Have I Been Pwned",
+        "fr": "Have I Been Pwned",
+        "def": "Website to check if your email has leaked."
+      },
+      {
+        "en": "GDPR fine",
+        "fr": "Amende RGPD",
+        "def": "Up to 4% of global turnover."
+      },
+      {
+        "en": "To notify / notification",
+        "fr": "Notifier / notification",
+        "def": "Companies must report breaches within 72 h."
+      },
+      {
+        "en": "Insider threat",
+        "fr": "Menace interne",
+        "def": ""
+      },
+      {
+        "en": "Misconfigured database / cloud",
+        "fr": "Base de données / cloud mal configuré",
+        "def": ""
+      },
+      {
+        "en": "Data minimisation",
+        "fr": "Minimisation des données",
+        "def": "Only collect what is necessary."
+      },
+      {
+        "en": "Identity theft",
+        "fr": "Usurpation d'identité",
+        "def": ""
+      },
+      {
+        "en": "Trust / reputation",
+        "fr": "Confiance / réputation",
+        "def": ""
+      }
+    ],
+    "phrases": [
+      "Data is the new oil — and data leaks are the new oil spills.",
+      "Once your data is leaked, you can never get it back."
+    ],
+    "questions": [
+      "Should companies be punished more severely for leaks?",
+      "Do we share too much personal data online?"
+    ]
+  },
+  {
+    "num": "05",
+    "title": "Future of sports",
+    "ai": false,
+    "intro": "Technologie et sport : VAR, données, esport, objets connectés, IA.",
+    "terms": [
+      {
+        "en": "Sports technology / sports tech",
+        "fr": "Technologie du sport",
+        "def": ""
+      },
+      {
+        "en": "VAR (Video Assistant Referee)",
+        "fr": "Assistance vidéo à l'arbitrage",
+        "def": ""
+      },
+      {
+        "en": "Goal-line technology / Hawk-Eye",
+        "fr": "Technologie sur la ligne de but",
+        "def": ""
+      },
+      {
+        "en": "Performance analysis / data analytics",
+        "fr": "Analyse de performance / de données",
+        "def": ""
+      },
+      {
+        "en": "Wearable sensors / GPS vest",
+        "fr": "Capteurs portables / gilet GPS",
+        "def": ""
+      },
+      {
+        "en": "Injury prevention",
+        "fr": "Prévention des blessures",
+        "def": ""
+      },
+      {
+        "en": "Esports / competitive gaming",
+        "fr": "Esport",
+        "def": ""
+      },
+      {
+        "en": "Streaming / broadcasting rights",
+        "fr": "Streaming / droits de diffusion",
+        "def": ""
+      },
+      {
+        "en": "Fan experience / fan engagement",
+        "fr": "Expérience des supporters",
+        "def": ""
+      },
+      {
+        "en": "Doping / gene doping",
+        "fr": "Dopage / dopage génétique",
+        "def": ""
+      },
+      {
+        "en": "Fairness / level playing field",
+        "fr": "Équité / égalité des chances",
+        "def": ""
+      },
+      {
+        "en": "Human error / referee",
+        "fr": "Erreur humaine / arbitre",
+        "def": ""
+      },
+      {
+        "en": "Enhanced Games",
+        "fr": "Enhanced Games",
+        "def": "Controversial competition allowing performance enhancers."
+      },
+      {
+        "en": "Smart stadium",
+        "fr": "Stade connecté",
+        "def": ""
+      },
+      {
+        "en": "Sustainability of major events",
+        "fr": "Durabilité des grands événements",
+        "def": ""
+      }
+    ],
+    "phrases": [
+      "Technology makes sport fairer but may take away its human spirit.",
+      "Should esports be considered real sports?"
+    ],
+    "questions": [
+      "Is esport a real sport?",
+      "Does VAR kill the emotion of football?",
+      "Should AI replace referees?"
+    ]
+  },
+  {
+    "num": "06",
+    "title": "Green computing",
+    "ai": false,
+    "intro": "Informatique durable : réduire la consommation d’énergie et l’empreinte des équipements et des services numériques.",
+    "terms": [
+      {
+        "en": "Green computing",
+        "fr": "Informatique durable",
+        "def": "Designing, using and disposing of IT equipment in ways that reduce its environmental impact."
+      },
+      {
+        "en": "Carbon footprint",
+        "fr": "Empreinte carbone",
+        "def": "The greenhouse gas emissions associated with a product, service or activity."
+      },
+      {
+        "en": "Energy efficiency",
+        "fr": "Efficacité énergétique",
+        "def": "Using less energy to perform the same task."
+      },
+      {
+        "en": "Power consumption",
+        "fr": "Consommation électrique",
+        "def": "The electrical power used by a device or system."
+      },
+      {
+        "en": "Renewable energy",
+        "fr": "Énergie renouvelable",
+        "def": "Energy from sources such as sunlight or wind."
+      },
+      {
+        "en": "Data centre",
+        "fr": "Centre de données",
+        "def": "A facility that houses servers, storage and networking equipment."
+      },
+      {
+        "en": "Cooling system",
+        "fr": "Système de refroidissement",
+        "def": "Equipment that removes heat to keep servers at a safe temperature."
+      },
+      {
+        "en": "Server consolidation",
+        "fr": "Consolidation de serveurs",
+        "def": "Running workloads on fewer physical servers to use resources more efficiently."
+      },
+      {
+        "en": "E-waste",
+        "fr": "Déchets électroniques",
+        "def": "Discarded electrical and electronic equipment."
+      },
+      {
+        "en": "Refurbishment",
+        "fr": "Reconditionnement",
+        "def": "Checking and repairing used equipment so it can be used again."
+      },
+      {
+        "en": "Right to repair",
+        "fr": "Droit à la réparation",
+        "def": "The ability to repair products, supported by access to parts, tools and documentation."
+      },
+      {
+        "en": "Product lifespan",
+        "fr": "Durée de vie d’un produit",
+        "def": "The period during which a product remains usable."
+      },
+      {
+        "en": "Life cycle assessment",
+        "fr": "Analyse du cycle de vie",
+        "def": "An assessment of environmental impacts from production through use and end of life."
+      },
+      {
+        "en": "Software bloat",
+        "fr": "Gonflement logiciel",
+        "def": "Growth in software size or resource needs that makes it heavier to run."
+      },
+      {
+        "en": "Eco-design",
+        "fr": "Écoconception",
+        "def": "Considering environmental impacts from the start of product or service design."
+      }
+    ],
+    "phrases": [
+      "Green computing aims to reduce the environmental impact of digital technology over its entire life cycle.",
+      "Extending the lifespan of computers can reduce the need to manufacture new devices.",
+      "Developers can reduce resource use by optimising software and avoiding unnecessary data transfers."
+    ],
+    "questions": [
+      "How can developers make their applications more energy-efficient?",
+      "Should companies repair old computers or replace them with more efficient models?",
+      "What can a data centre do to reduce its environmental impact?"
+    ]
+  }
+]
